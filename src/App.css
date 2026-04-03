@@ -1,0 +1,121 @@
+/* ตั้งค่าพื้นฐานให้หน้าจอ */
+body {
+    margin: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #f9fafb; /* พื้นหลังสีเทาอ่อนมากๆ */
+    color: #1f2937;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+  }
+  
+  .App {
+    width: 100%;
+    max-width: 1200px; /* จำกัดความกว้างไม่ให้เต็มจอเกินไป */
+    padding: 40px 20px;
+  }
+  
+  /* สไตล์หัวข้อใหญ่ */
+  .main-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 50px;
+    color: #111827;
+  }
+  
+  /* Container ที่คุมการ์ดหนังทั้งหมด */
+  .movie-container {
+    display: flex;
+    flex-direction: column; /* เรียงการ์ดลงมาด้านล่าง */
+    align-items: center; /* จัดให้อยู่ตรงกลางจอ */
+    gap: 30px; /* ระยะห่างระหว่างการ์ด */
+  }
+  
+  /* --- สไตล์ของการ์ดหนัง (Movie Card) --- */
+  .movie-card {
+    background: white;
+    width: 100%;
+    max-width: 600px; /* ความกว้างสูงสุดของการ์ด */
+    border-radius: 16px; /* ขอบมน */
+    padding: 24px;
+    display: flex; /* จัดรูปกับข้อความให้อยู่ข้างกัน */
+    gap: 24px; /* ระยะห่างระหว่างรูปกับข้อความ */
+    
+    /* เงาด้านล่างแบบนุ่มนวลตามรูป */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+  }
+  
+  .movie-card:hover {
+    transform: translateY(-5px); /* ยกตัวขึ้นเมื่อ hover */
+    transition: transform 0.2s ease; /* เวลายกเมาส์ชี้ให้ขยับนิดนึง */
+  }
+  
+  
+  /* --- ส่วนรูปภาพ --- */
+  .movie-image-wrapper {
+    flex-shrink: 0; /* ไม่ให้รูปโดนบีบ */
+  }
+  
+  .movie-image {
+    width: 150px; /* กำหนดขนาดรูปให้เท่ากัน */
+    height: 150px;
+    object-fit: cover; /* ตัดรูปให้พอดีกรอบ ไม่เบี้ยว */
+    border-radius: 12px; /* ขอบมนให้รูปภาพ */
+  }
+  
+  /* --- ส่วนรายละเอียด --- */
+  .movie-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* ระยะห่างระหว่างบรรทัดข้อความ */
+    flex-grow: 1;
+  }
+  
+  /* สไตล์หัวข้อหนัง (Title) */
+  .movie-title-text {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #111827;
+  }
+  
+  /* สไตล์ข้อความทั่วไป (Year, Runtime) */
+  .movie-info {
+    margin: 0;
+    font-size: 1rem;
+    color: #4b5563;
+  }
+  
+  /* สไตล์ตัวหนังสือตัวหนาข้างหน้า (Label) */
+  .label {
+    font-weight: 600;
+    color: #1f2937;
+    margin-right: 4px;
+  }
+  
+  /* --- ส่วน Genres --- */
+  .movie-genres-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+  }
+  
+  .genres-list {
+    display: flex;
+    gap: 8px; /* ระยะห่างระหว่าง Badge */
+    flex-wrap: wrap; /* ถ้าเยอะเกินให้ขึ้นบรรทัดใหม่ */
+  }
+  
+  /* สไตล์ปุ่ม Genre (Badge) */
+  .genre-badge {
+    background-color: #f0b9a7; 
+    color: black; 
+    padding: 4px 12px;
+    border-radius: 10px; /* ทำเป็นทรงวงรี */
+    font-size: 0.875rem;
+    font-weight: 500;
+  }
